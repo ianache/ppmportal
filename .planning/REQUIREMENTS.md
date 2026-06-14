@@ -76,28 +76,28 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| GLAB-01 | TBD | Pending |
-| GLAB-02 | TBD | Pending |
-| PLAN-01 | TBD | Pending |
-| PLAN-02 | TBD | Pending |
-| PLAN-03 | TBD | Pending |
-| PLAN-04 | TBD | Pending |
-| ABSC-01 | TBD | Pending |
-| ABSC-02 | TBD | Pending |
-| ALOC-01 | TBD | Pending |
-| ALOC-02 | TBD | Pending |
-| ALOC-03 | TBD | Pending |
-| ALOC-04 | TBD | Pending |
-| ALOC-05 | TBD | Pending |
-| PLAT-01 | TBD | Pending |
-| PLAT-02 | TBD | Pending |
-| PLAT-03 | TBD | Pending |
+| GLAB-01 | Phase 2 | Pending |
+| GLAB-02 | Phase 2 | Pending |
+| PLAN-01 | Phase 3 | Pending |
+| PLAN-02 | Phase 3 | Pending |
+| PLAN-03 | Phase 3 | Pending |
+| PLAN-04 | Phase 5 | Pending |
+| ABSC-01 | Phase 4 | Pending |
+| ABSC-02 | Phase 4 | Pending |
+| ALOC-01 | Phase 4 | Pending |
+| ALOC-02 | Phase 4 | Pending |
+| ALOC-03 | Phase 4 | Pending |
+| ALOC-04 | Phase 4 | Pending |
+| ALOC-05 | Phase 4 | Pending |
+| PLAT-01 | Phase 1 | Pending |
+| PLAT-02 | Phase 1 | Pending |
+| PLAT-03 | Phase 1 | Pending |
 
 **Coverage:**
 - v1 requirements: 16 total
-- Mapped to phases: 0
-- Unmapped: 16 ⚠️ (resolved during roadmap creation)
+- Mapped to phases: 16
+- Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-06-14*
-*Last updated: 2026-06-14 after initial definition*
+*Last updated: 2026-06-14 after roadmap creation*
